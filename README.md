@@ -1,2 +1,2 @@
 # billimtalk-ai-usage
-BillimTalk AI usage log (UOS AI biz final project)
+빌려Dream (formerly 빌림톡) AI usage log (UOS AI biz final project)
